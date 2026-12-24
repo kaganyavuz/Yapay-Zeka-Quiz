@@ -3,13 +3,13 @@ Yapay Zekâ Spam Tespit Sistemi – Sonuç ve Değerlendirme
 
 Cevabım: 
 
-yapay zeka kendisine verilen veriler üzerinden sonuçlar ürettiği için bu bilgiler eksik veya yanlıi çıkabilir. Her durumu bir insan gibi anlayıp,yorumlayamayacağı için bazen hatalı sonuclar çıkabilir.
+Yapay zeka kendisine verilen veriler üzerinden sonuçlar ürettiği için bu bilgiler eksik veya yanlış çıkabilir. Her durumu bir insan gibi anlayıp, yorumlayamayacağı için bazen hatalı sonuçlar çıkabilir.
 
 2. Yüksek güven skoru sonucun kesinlikle doğru olduğunu gösterir mi?
 
 Cevabım:
 
-hayır göstermez. yapay zekanın sonuca yüksek güven duyması, o sonucun kesinlikle doğru olacağı anlamına gelmez. Bazen yanlış bir cevabı da doğruymuş gibi sunabilir. Bu yüzden yalnızca güven skoruna bakarak karar vermek doğru değildir.
+Hayır göstermez. Yapay zekanın sonuca yüksek güven duyması, o sonucun kesinlikle doğru olacağı anlamına gelmez. Bazen yanlış bir cevabı da doğruymuş gibi sunabilir. Bu yüzden yalnızca güven skoruna bakarak karar vermek doğru değildir.
 
 3. Yanlış kararların azaltılması için neler yapılabilir?
 
